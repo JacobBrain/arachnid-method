@@ -65,6 +65,17 @@ body {
     animation: fadeIn 0.7s ease 0.15s forwards;
 }
 
+.hint {
+    text-align: center;
+    font-size: 0.78rem;
+    color: rgba(12, 27, 50, 0.4);
+    margin-top: -36px;
+    margin-bottom: 36px;
+    letter-spacing: 0.01em;
+    opacity: 0;
+    animation: fadeIn 0.7s ease 0.4s forwards;
+}
+
 /* ===== VISUAL CONTAINER ===== */
 .method-visual {
     position: relative;
